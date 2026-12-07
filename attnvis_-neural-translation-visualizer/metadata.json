@@ -1,0 +1,6 @@
+{
+  "name": "AttentioScope",
+  "description": "Interactive attention visualizer and neural machine translation workbench powered by a recurrent Seq2Seq model with multi-head cross-attention trained on 12,500 parallel sentence pairs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
